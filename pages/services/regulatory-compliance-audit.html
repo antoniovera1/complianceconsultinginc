@@ -293,45 +293,21 @@
 
             <div class="row justify-content-center">
                 <div class="col-lg-7 col-md-9">
-                    <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-                        <div class="mb-3">
-                            <label for="name" class="form-label">Your Name</label>
-                            <input type="text" class="form-control" id="name" name="name" placeholder="Jane Smith" required>
-                        </div>
-                        <div class="mb-3">
-                            <label for="company" class="form-label">Company / Organization</label>
-                            <input type="text" class="form-control" id="company" name="company" placeholder="Your Company Name" required>
-                        </div>
-                        <div class="mb-3">
-                            <label for="email" class="form-label">Email Address</label>
-                            <input type="email" class="form-control" id="email" name="email" placeholder="jane@yourcompany.com" required>
-                        </div>
-                        <div class="mb-3">
-                            <label for="phone" class="form-label">Phone Number</label>
-                            <input type="tel" class="form-control" id="phone" name="phone" placeholder="+1 (555) 000-0000">
-                        </div>
-                        <div class="mb-3">
-                            <label for="industry" class="form-label">Industry</label>
-                            <select class="form-control" id="industry" name="industry">
-                                <option value="">Select your industry…</option>
-                                <option>Financial Services</option>
-                                <option>Healthcare</option>
-                                <option>Manufacturing</option>
-                                <option>Technology</option>
-                                <option>Construction</option>
-                                <option>Education</option>
-                                <option>Other</option>
-                            </select>
-                        </div>
-                        <div class="mb-4">
-                            <label for="message" class="form-label">Tell Us About Your Compliance Needs</label>
-                            <textarea class="form-control" id="message" name="message" rows="5"
-                                placeholder="Describe your current compliance challenges, applicable regulations, or any specific concerns you have…" required></textarea>
-                        </div>
-                        <input type="hidden" name="_service" value="Regulatory Compliance Audit">
-                        <div class="d-grid">
-                            <button type="submit" class="btn btn-gold py-3">Submit Request</button>
-                        </div>
+                    
+                    <form
+                        action="https://formspree.io/f/myklbnlp"
+                        method="POST"
+                        >
+                        <label>
+                            Your email:
+                            <input type="email" name="email">
+                        </label>
+                        <label>
+                            Your message:
+                            <textarea name="message"></textarea>
+                        </label>
+                        <!-- your other form fields go here -->
+                        <button type="submit">Send</button>
                     </form>
                     <p class="text-center mt-4" style="font-size: 0.85rem; color: var(--slate);">
                         Or contact us directly: <strong>vera_marco@yahoo.com</strong> &nbsp;|&nbsp; <strong>+1 (915) 219-4039</strong>
